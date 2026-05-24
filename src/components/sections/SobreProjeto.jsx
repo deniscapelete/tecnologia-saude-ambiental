@@ -44,7 +44,7 @@ export default function SobreProjeto() {
       </div>
 
       <div className="border-t border-green-700 mt-12 pt-6 text-center">
-        <p className="text-green-400 text-sm">© 2025 Tecnologia e Saúde Ambiental</p>
+        <p className="text-green-400 text-sm">© {new Date().getFullYear()} Tecnologia e Saúde Ambiental</p>
       </div>
     </section>
   )
